@@ -1,0 +1,12 @@
+{
+    "frame": "frame_0027.jpg",
+    "angles": {
+        "spine_tilt": 62.65
+    },
+    "velocities": {
+        "spine_tilt_velocity": 12.0
+    },
+    "stability_metrics": {
+        "torso_sway": 62.65
+    }
+}

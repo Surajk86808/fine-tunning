@@ -1,0 +1,14 @@
+{
+    "frame": "frame_0063.jpg",
+    "angles": {
+        "right_shoulder": 131.83,
+        "spine_tilt": 25.54
+    },
+    "velocities": {
+        "right_shoulder_velocity": 2.36,
+        "spine_tilt_velocity": -3.53
+    },
+    "stability_metrics": {
+        "torso_sway": 25.54
+    }
+}

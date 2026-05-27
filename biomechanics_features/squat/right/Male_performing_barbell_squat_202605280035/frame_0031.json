@@ -1,0 +1,24 @@
+{
+    "frame": "frame_0031.jpg",
+    "angles": {
+        "left_elbow": 125.13,
+        "right_elbow": 139.07,
+        "left_shoulder": 32.25,
+        "right_shoulder": 55.11,
+        "right_knee": 145.3,
+        "right_hip": 152.46,
+        "spine_tilt": 26.92
+    },
+    "velocities": {
+        "left_elbow_velocity": 40.77,
+        "right_elbow_velocity": 9.15,
+        "left_shoulder_velocity": -13.55,
+        "right_shoulder_velocity": 1.53,
+        "right_knee_velocity": -3.86,
+        "right_hip_velocity": -8.32,
+        "spine_tilt_velocity": 0.81
+    },
+    "stability_metrics": {
+        "torso_sway": 26.92
+    }
+}

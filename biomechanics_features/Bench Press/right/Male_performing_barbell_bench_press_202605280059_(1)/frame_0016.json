@@ -1,0 +1,18 @@
+{
+    "frame": "frame_0016.jpg",
+    "angles": {
+        "left_elbow": 66.61,
+        "left_shoulder": 79.43,
+        "right_shoulder": 87.64,
+        "spine_tilt": 79.6
+    },
+    "velocities": {
+        "left_elbow_velocity": -13.08,
+        "left_shoulder_velocity": 10.27,
+        "right_shoulder_velocity": 32.08,
+        "spine_tilt_velocity": -0.32
+    },
+    "stability_metrics": {
+        "torso_sway": 79.6
+    }
+}

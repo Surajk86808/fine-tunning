@@ -1,0 +1,20 @@
+{
+    "frame": "frame_0038.jpg",
+    "angles": {
+        "right_elbow": 92.34,
+        "right_shoulder": 59.63,
+        "right_knee": 117.25,
+        "right_hip": 156.32,
+        "spine_tilt": 84.75
+    },
+    "velocities": {
+        "right_elbow_velocity": 1.26,
+        "right_shoulder_velocity": -9.1,
+        "right_knee_velocity": -2.12,
+        "right_hip_velocity": 0.79,
+        "spine_tilt_velocity": -2.4
+    },
+    "stability_metrics": {
+        "torso_sway": 84.75
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "frame": "frame_0005.jpg",
+    "angles": {
+        "left_elbow": 128.65,
+        "right_elbow": 86.45,
+        "left_shoulder": 77.28,
+        "right_shoulder": 28.13,
+        "left_knee": 92.69,
+        "right_knee": 56.3,
+        "left_hip": 62.03,
+        "right_hip": 93.75,
+        "spine_tilt": 49.25
+    },
+    "velocities": {
+        "left_elbow_velocity": 23.45,
+        "right_elbow_velocity": 18.07,
+        "left_shoulder_velocity": 4.35,
+        "right_shoulder_velocity": -21.37,
+        "left_knee_velocity": 14.24,
+        "right_knee_velocity": -9.04,
+        "left_hip_velocity": 17.66,
+        "right_hip_velocity": -2.85,
+        "spine_tilt_velocity": -8.74
+    },
+    "stability_metrics": {
+        "torso_sway": 49.25
+    }
+}
